@@ -1,0 +1,19 @@
+name: Hello
+on: push
+jobs: 
+    say-hello: 
+        runs-on: ubuntu-latest
+        steps: 
+            - name: greetings
+              run: echo "HELLO"
+            - name: bye
+              run: echo "Bye"
+    new-job: 
+        runs-on: ubuntu-latest
+        steps: 
+            - name: new step 1
+              run: echo "HELLO"
+            - name: bye
+              run: echo "Bye"
+              
+
